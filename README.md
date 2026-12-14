@@ -101,7 +101,7 @@
   (see scripts/generate-waka.py). DO NOT edit by hand; edits will be overwritten.
 -->
 <!--START_SECTION:wakabadge-->
-<img src="https://img.shields.io/badge/⏱_Code_Time-23%20hrs%2031%20mins%20this%20week-blue?style=for-the-badge&logo=wakatime&logoColor=white" alt="Code time this week: 23h 31m"/>
+<img src="https://img.shields.io/badge/⏱_Code_Time-16%20hrs%2049%20mins%20this%20week-blue?style=for-the-badge&logo=wakatime&logoColor=white" alt="Code time this week: 16h 49m"/>
 <!--END_SECTION:wakabadge-->
 
 ### 🦉 When I ship
@@ -119,49 +119,49 @@
 ⌚︎ Time Zone: Europe/Paris
 
 💬 Programming Languages:
-Python        11 hrs 7 mins   ██████████░░░░░░░░░░░░   47.23 %
-TypeScript    4 hrs 13 mins   ████░░░░░░░░░░░░░░░░░░   17.96 %
-C++            3 hrs 9 mins   ███░░░░░░░░░░░░░░░░░░░   13.36 %
-Shell         1 hrs 23 mins   █░░░░░░░░░░░░░░░░░░░░░    5.91 %
-CMake          1 hrs 1 mins   █░░░░░░░░░░░░░░░░░░░░░    4.32 %
-Makefile      0 hrs 47 mins   █░░░░░░░░░░░░░░░░░░░░░    3.34 %
-Dockerfile    0 hrs 33 mins   █░░░░░░░░░░░░░░░░░░░░░    2.36 %
-YAML          0 hrs 27 mins   ░░░░░░░░░░░░░░░░░░░░░░    1.92 %
-JSON          0 hrs 23 mins   ░░░░░░░░░░░░░░░░░░░░░░    1.62 %
-Markdown      0 hrs 14 mins   ░░░░░░░░░░░░░░░░░░░░░░    0.98 %
-Rust           0 hrs 7 mins   ░░░░░░░░░░░░░░░░░░░░░░    0.50 %
-Git Config     0 hrs 7 mins   ░░░░░░░░░░░░░░░░░░░░░░    0.47 %
+Python        8 hrs 41 mins   ███████████░░░░░░░░░░░   51.64 %
+TypeScript    2 hrs 43 mins   ████░░░░░░░░░░░░░░░░░░   16.20 %
+C++            2 hrs 5 mins   ███░░░░░░░░░░░░░░░░░░░   12.35 %
+Shell         0 hrs 52 mins   █░░░░░░░░░░░░░░░░░░░░░    5.13 %
+CMake         0 hrs 40 mins   █░░░░░░░░░░░░░░░░░░░░░    4.01 %
+Makefile      0 hrs 31 mins   █░░░░░░░░░░░░░░░░░░░░░    3.08 %
+Dockerfile    0 hrs 24 mins   █░░░░░░░░░░░░░░░░░░░░░    2.41 %
+YAML          0 hrs 19 mins   ░░░░░░░░░░░░░░░░░░░░░░    1.87 %
+JSON          0 hrs 15 mins   ░░░░░░░░░░░░░░░░░░░░░░    1.48 %
+Markdown       0 hrs 9 mins   ░░░░░░░░░░░░░░░░░░░░░░    0.91 %
+Git Config     0 hrs 5 mins   ░░░░░░░░░░░░░░░░░░░░░░    0.47 %
+Rust           0 hrs 5 mins   ░░░░░░░░░░░░░░░░░░░░░░    0.46 %
 
 🔥 Editors:
-VS Code           19 hrs 22 mins   ██████████████████░░░░   82.35 %
-Neovim             1 hrs 49 mins   ██░░░░░░░░░░░░░░░░░░░░    7.75 %
-Xcode              1 hrs 10 mins   █░░░░░░░░░░░░░░░░░░░░░    4.96 %
-Android Studio     1 hrs 10 mins   █░░░░░░░░░░░░░░░░░░░░░    4.94 %
+VS Code           13 hrs 45 mins   ██████████████████░░░░   81.84 %
+Neovim             1 hrs 22 mins   ██░░░░░░░░░░░░░░░░░░░░    8.13 %
+Xcode              0 hrs 51 mins   █░░░░░░░░░░░░░░░░░░░░░    5.10 %
+Android Studio     0 hrs 50 mins   █░░░░░░░░░░░░░░░░░░░░░    4.92 %
 
 💻 Operating System:
-Mac           13 hrs 31 mins   █████████████░░░░░░░░░   57.46 %
-Arch Linux     10 hrs 0 mins   █████████░░░░░░░░░░░░░   42.54 %
+Mac           10 hrs 11 mins   █████████████░░░░░░░░░   60.61 %
+Arch Linux     6 hrs 37 mins   █████████░░░░░░░░░░░░░   39.39 %
 ```
 
-🌞 **I'm Most Productive at Night**
+🌞 **I'm Most Productive at Evening**
 
 ```text
-🌞 Morning     3 commits   ██░░░░░░░░░░░░░░░░░░░░    7.94 %
-🌆 Daytime     8 commits   █████░░░░░░░░░░░░░░░░░   22.31 %
-🌃 Evening    12 commits   ███████░░░░░░░░░░░░░░░   33.54 %
-🌙 Night      13 commits   ████████░░░░░░░░░░░░░░   36.21 %
+🌞 Morning     3 commits   ██░░░░░░░░░░░░░░░░░░░░    8.16 %
+🌆 Daytime     7 commits   █████░░░░░░░░░░░░░░░░░   21.40 %
+🌃 Evening    12 commits   ████████░░░░░░░░░░░░░░   35.89 %
+🌙 Night      11 commits   ████████░░░░░░░░░░░░░░   34.54 %
 ```
 
 📅 **I'm Most Productive on Monday**
 
 ```text
-Monday       6 commits   ████░░░░░░░░░░░░░░░░░░   17.82 %
-Tuesday      6 commits   ████░░░░░░░░░░░░░░░░░░   16.53 %
-Wednesday    6 commits   ████░░░░░░░░░░░░░░░░░░   17.29 %
-Thursday     5 commits   ███░░░░░░░░░░░░░░░░░░░   15.04 %
-Friday       5 commits   ███░░░░░░░░░░░░░░░░░░░   13.71 %
-Saturday     3 commits   ██░░░░░░░░░░░░░░░░░░░░    8.72 %
-Sunday       4 commits   ██░░░░░░░░░░░░░░░░░░░░   10.89 %
+Monday       6 commits   ████░░░░░░░░░░░░░░░░░░   16.92 %
+Tuesday      5 commits   ████░░░░░░░░░░░░░░░░░░   15.97 %
+Wednesday    5 commits   ███░░░░░░░░░░░░░░░░░░░   15.78 %
+Thursday     5 commits   ███░░░░░░░░░░░░░░░░░░░   15.44 %
+Friday       5 commits   ████░░░░░░░░░░░░░░░░░░   15.95 %
+Saturday     3 commits   ██░░░░░░░░░░░░░░░░░░░░   10.19 %
+Sunday       3 commits   ██░░░░░░░░░░░░░░░░░░░░    9.76 %
 ```
 <!--END_SECTION:waka-->
 
